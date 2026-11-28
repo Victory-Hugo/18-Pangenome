@@ -1,0 +1,65 @@
+2025-11-15 21:12:38.990 | INFO     | pgap2.utils.supply:set_verbosity_level:126 - Please check the intact log in preprocess.log.
+2025-11-15 21:12:38.990 | INFO     | pgap2.utils.supply:check_dependency:91 - Dependency draw_prep is checked: /home/luolintao/miniconda3/envs/BigLin/lib/python3.10/site-packages/pgap2/dependencies/draw_prep.r
+2025-11-15 21:12:38.994 | INFO     | pgap2.utils.supply:check_dependency:91 - Dependency cdhit is checked: /home/luolintao/miniconda3/envs/BigLin/bin/cd-hit
+2025-11-15 21:12:38.998 | INFO     | pgap2.utils.supply:check_dependency:91 - Dependency diamond is checked: /home/luolintao/miniconda3/envs/BigLin/bin/diamond
+2025-11-15 21:12:39.000 | INFO     | pgap2.utils.preprocess:main:284 - Load strain from /mnt/c/Users/Administrator/Desktop/input
+2025-11-15 21:12:39.987 | INFO     | pgap2.utils.data_loader:file_parser:592 - Total loaded gene count: 15629
+2025-11-15 21:12:39.995 | INFO     | pgap2.utils.data_loader:file_parser:599 - Writing the total involved gene and annotation...
+2025-11-15 21:12:40.672 | INFO     | pgap2.utils.data_loader:file_parser:619 - Check the total involved protein sequence in /mnt/c/Users/Administrator/Desktop/output/prep/total.involved_prot.fa
+2025-11-15 21:12:40.672 | INFO     | pgap2.utils.data_loader:file_parser:621 - Check the total annotation in /mnt/c/Users/Administrator/Desktop/output/prep/total.involved_annot.tsv
+2025-11-15 21:12:40.673 | INFO     | pgap2.utils.generate_tree:generate_tree:215 - - Hierarchical clustering...
+2025-11-15 21:12:43.494 | INFO     | pgap2.utils.generate_tree:generate_tree:289 - - Running diamond to get the ortholog node distance graph...
+2025-11-15 21:12:44.870 | INFO     | pgap2.utils.generate_tree:generate_tree:298 - - Loading the ortholog node distance graph...
+2025-11-15 21:12:45.246 | INFO     | pgap2.utils.generate_tree:generate_tree:330 - - Recording the paralog node in the distance graph...
+2025-11-15 21:12:45.295 | INFO     | pgap2.utils.generate_tree:generate_tree:332 - - Extracting the node relationship...
+2025-11-15 21:12:46.131 | INFO     | pgap2.utils.preprocess:main:296 - Extract the feature of each strain ...
+2025-11-15 21:12:46.148 | INFO     | pgap2.utils.preprocess:main:299 - Extract the genome attributions of each strain ...
+2025-11-15 21:12:46.288 | INFO     | pgap2.utils.preprocess:main:316 - Representative strain selecting ...
+2025-11-15 21:12:46.336 | INFO     | pgap2.utils.preprocess:main:321 - Representative strain GCA_000021165.1 selected
+2025-11-15 21:12:46.336 | INFO     | pgap2.utils.preprocess:main:323 - Gene code and gene length statistics ...
+2025-11-15 21:12:46.662 | INFO     | pgap2.utils.preprocess:main:347 - ANI calculating that will take some time...
+2025-11-15 21:12:46.802 | INFO     | pgap2.lib.species:find_outlier:52 - Finding outlier with ANI < 95
+2025-11-15 21:12:46.802 | WARNING  | pgap2.lib.species:find_outlier:59 - Outlier found: 6 with ANI 94.8473892211914
+2025-11-15 21:12:46.802 | WARNING  | pgap2.lib.species:find_outlier:59 - Outlier found: 9 with ANI 94.82966613769531
+2025-11-15 21:12:46.803 | WARNING  | pgap2.lib.species:find_outlier:59 - Outlier found: 4 with ANI 94.70874786376953
+2025-11-15 21:12:46.803 | WARNING  | pgap2.lib.species:find_outlier:59 - Outlier found: 2 with ANI 94.58163452148438
+2025-11-15 21:12:46.803 | WARNING  | pgap2.lib.species:find_outlier:59 - Outlier found: 3 with ANI 89.5479965209961
+2025-11-15 21:12:46.804 | WARNING  | pgap2.lib.species:get_outlier:73 - Outlier found by ani: GCA_000020245.1
+2025-11-15 21:12:46.804 | WARNING  | pgap2.lib.species:get_outlier:73 - Outlier found by ani: GCA_000023805.1
+2025-11-15 21:12:46.805 | WARNING  | pgap2.lib.species:get_outlier:73 - Outlier found by ani: GCA_000011725.1
+2025-11-15 21:12:46.805 | WARNING  | pgap2.lib.species:get_outlier:73 - Outlier found by ani: GCA_000008785.1
+2025-11-15 21:12:46.805 | WARNING  | pgap2.lib.species:get_outlier:73 - Outlier found by ani: GCA_000009305.1
+2025-11-15 21:12:46.805 | INFO     | pgap2.utils.preprocess:main:356 - preprocess results output...
+2025-11-15 21:12:46.825 | WARNING  | pgap2.utils.preprocess:main:364 - Total 5 strain were discarded due to low quality or dissimilirity with others.
+2025-11-15 21:12:46.825 | WARNING  | pgap2.utils.preprocess:main:367 - discarded strain: GCA_000008785.1
+2025-11-15 21:12:46.825 | WARNING  | pgap2.utils.preprocess:main:367 - discarded strain: GCA_000020245.1
+2025-11-15 21:12:46.826 | WARNING  | pgap2.utils.preprocess:main:367 - discarded strain: GCA_000009305.1
+2025-11-15 21:12:46.826 | WARNING  | pgap2.utils.preprocess:main:367 - discarded strain: GCA_000023805.1
+2025-11-15 21:12:46.826 | WARNING  | pgap2.utils.preprocess:main:367 - discarded strain: GCA_000011725.1
+2025-11-15 21:12:46.826 | INFO     | pgap2.lib.pklcheck:pickle_:42 - Pickle the data to /mnt/c/Users/Administrator/Desktop/output/prep/preprocess.pkl
+2025-11-15 21:12:46.826 | INFO     | pgap2.lib.pklcheck:pickle_:44 - Object: file_dict
+2025-11-15 21:12:46.827 | INFO     | pgap2.lib.pklcheck:pickle_:44 - Object: pangenome
+2025-11-15 21:12:46.827 | INFO     | pgap2.lib.pklcheck:pickle_:44 - Object: tree
+2025-11-15 21:12:46.827 | INFO     | pgap2.lib.pklcheck:pickle_:45 - -----------------
+2025-11-15 21:12:46.827 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: orth_id = 0.98
+2025-11-15 21:12:46.827 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: para_id = 0.7
+2025-11-15 21:12:46.828 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: dup_id = 0.99
+2025-11-15 21:12:46.828 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: accurate = False
+2025-11-15 21:12:46.828 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: id_attr_key = ID
+2025-11-15 21:12:46.828 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: type_filter = CDS
+2025-11-15 21:12:46.828 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: coverage = 0.98
+2025-11-15 21:12:46.829 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: AS = 0.6
+2025-11-15 21:12:46.829 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: AL = 0.6
+2025-11-15 21:12:46.829 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: LD = 0.6
+2025-11-15 21:12:46.829 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: retrieve = False
+2025-11-15 21:12:46.829 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: evalue = 1e-05
+2025-11-15 21:12:46.829 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: aligner = diamond
+2025-11-15 21:12:46.830 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: clust_method = cdhit
+2025-11-15 21:12:46.830 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: annot = False
+2025-11-15 21:12:46.830 | INFO     | pgap2.lib.pklcheck:pickle_:47 - Key: falen = 20
+2025-11-15 21:12:46.937 | INFO     | pgap2.utils.preprocess:main:386 - preprocess results drawing...
+2025-11-15 21:12:46.970 | INFO     | pgap2.utils.preprocess:main:390 - Report at /mnt/c/Users/Administrator/Desktop/output/prep/pgap2.preprocess.html
+2025-11-15 21:12:48.626 | INFO     | pgap2.utils.preprocess:main:395 - Vector report at /mnt/c/Users/Administrator/Desktop/output/prep:
+2025-11-15 21:12:48.626 | INFO     | pgap2.utils.preprocess:main:408 - [1/1] pgap2.preprocess.pdf
+2025-11-15 21:12:48.627 | INFO     | pgap2.utils.preprocess:main:410 - Done
+2025-11-15 21:12:48.633 | SUCCESS  | pgap2.main:main:35 - Total time used: 9.65s

@@ -1,0 +1,27 @@
+2025-11-15 21:13:00.620 | INFO     | pgap2.utils.supply:set_verbosity_level:126 - Please check the intact log in postprocess_profile.log.
+2025-11-15 21:13:00.622 | INFO     | pgap2.utils.supply:check_dependency:91 - Dependency draw_post_profile is checked: /home/luolintao/miniconda3/envs/BigLin/lib/python3.10/site-packages/pgap2/dependencies/draw_post_profile.r
+2025-11-15 21:13:00.639 | INFO     | pgap2.postprocess.profile:main:43 - Reading the pangenome information...
+2025-11-15 21:13:00.649 | INFO     | pgap2.utils.tools:detect_separator:51 - The separator of the file is [table].
+2025-11-15 21:13:00.667 | INFO     | pgap2.postprocess.stat:get_rarefaction:206 - Start rarefaction analysis with 8 threads
+2025-11-15 21:13:00.668 | INFO     | pgap2.postprocess.stat:get_rarefaction:210 - 10 strains were found in file
+2025-11-15 21:13:00.668 | INFO     | pgap2.postprocess.stat:get_rarefaction:211 - Loaded 4551 gene clusters
+2025-11-15 21:13:00.668 | WARNING  | pgap2.postprocess.stat:get_rarefaction:219 - You assigned 100 strains, but only 10 strains were found.
+2025-11-15 21:13:00.669 | WARNING  | pgap2.postprocess.stat:get_rarefaction:221 - All 10 strains will be used.
+2025-11-15 21:13:00.669 | INFO     | pgap2.postprocess.stat:get_rarefaction:230 - Sampling 100 strains 1 times.
+2025-11-15 21:13:01.189 | INFO     | pgap2.postprocess.profile:main:56 - Starting rarefaction curve fitting.
+2025-11-15 21:13:01.190 | INFO     | pgap2.postprocess.stat:fit_rerefaction:142 - Fitting core gene data.
+2025-11-15 21:13:01.195 | INFO     | pgap2.postprocess.stat:fit_rerefaction:145 - Optimal parameters for core genes: [ 1.98227284e+03  1.79239265e-01 -2.04857140e+02]
+2025-11-15 21:13:01.195 | INFO     | pgap2.postprocess.stat:fit_rerefaction:148 - Fitting pan gene data.
+2025-11-15 21:13:01.195 | INFO     | pgap2.postprocess.stat:fit_rerefaction:151 - Optimal parameters for pan genes: [1.41933486e+03 4.95219316e-01]
+2025-11-15 21:13:01.196 | INFO     | pgap2.postprocess.stat:log_pan_genome_state:112 - The pan-genome is open. The pan-genome is open, meaning that the discovery of new genes will continue as more genomes are added.
+2025-11-15 21:13:01.196 | INFO     | pgap2.postprocess.stat:log_pan_genome_state:117 - The coefficient k is approximately 1419.33, indicating the initial addition rate of new gene clusters per genome.
+Larger values of k suggest a higher initial rate of gene discovery. 
+2025-11-15 21:13:01.196 | INFO     | pgap2.postprocess.profile:main:62 - Drawing...
+2025-11-15 21:13:01.223 | INFO     | pgap2.postprocess.profile:main:65 - Report at /mnt/c/Users/Administrator/Desktop/output/post/postprocess_profile.html
+2025-11-15 21:13:01.223 | INFO     | pgap2.postprocess.profile:main:67 - Draw the vector report...
+2025-11-15 21:13:02.914 | INFO     | pgap2.postprocess.profile:main:70 - Vector report at /mnt/c/Users/Administrator/Desktop/output/post:
+2025-11-15 21:13:02.915 | INFO     | pgap2.postprocess.profile:main:85 - [1/2] pgap2.postprocess_stat_para.pdf
+2025-11-15 21:13:02.915 | INFO     | pgap2.postprocess.profile:main:87 - [2/2] pgap2.postprocess_profile.pdf
+2025-11-15 21:13:02.915 | INFO     | pgap2.postprocess.profile:main:90 - Vector report at /mnt/c/Users/Administrator/Desktop/output/post:
+2025-11-15 21:13:02.915 | SUCCESS  | pgap2.postprocess.profile:main:92 - Done
+2025-11-15 21:13:02.915 | SUCCESS  | pgap2.main:main:35 - Total time used: 2.30s

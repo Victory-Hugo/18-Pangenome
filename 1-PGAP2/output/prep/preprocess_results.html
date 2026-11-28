@@ -1,0 +1,3118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PGAP2 Preprocess</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/jquery.min.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/jquery-ui.min.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/ResizeSensor.js"></script>
+
+    
+</head>
+<body >
+    <style>.box {  } </style>
+        
+    <div class="box">
+                <div id="PGAP2_preprocess_ani_scatter3d" class="chart-container" style="position: absolute; width: 518px; height: 258px; top: 67px; left: 586px;"></div>
+    <script>
+        var chart_PGAP2_preprocess_ani_scatter3d = echarts.init(
+            document.getElementById('PGAP2_preprocess_ani_scatter3d'), 'light', {renderer: 'canvas'});
+        var option_PGAP2_preprocess_ani_scatter3d = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "graph",
+            "layout": "force",
+            "symbolSize": 10,
+            "circular": {
+                "rotateLabel": false
+            },
+            "force": {
+                "repulsion": 50,
+                "gravity": 0.2,
+                "edgeLength": 50,
+                "friction": 0.6,
+                "layoutAnimation": true
+            },
+            "label": {
+                "show": true,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 1,
+                "curveness": 0.2,
+                "type": "solid"
+            },
+            "roam": true,
+            "draggable": false,
+            "focusNodeAdjacency": true,
+            "data": [
+                {
+                    "name": "GCA_000021165.1",
+                    "fixed": false,
+                    "value": 1,
+                    "category": "Pass",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                },
+                {
+                    "name": "GCA_000008525.1",
+                    "fixed": false,
+                    "value": 95.82835388183594,
+                    "category": "Pass",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                },
+                {
+                    "name": "GCA_000021465.1",
+                    "fixed": false,
+                    "value": 95.81076049804688,
+                    "category": "Pass",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                },
+                {
+                    "name": "GCA_000013245.1",
+                    "fixed": false,
+                    "value": 95.76786804199219,
+                    "category": "Pass",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                },
+                {
+                    "name": "GCA_000020245.1",
+                    "fixed": false,
+                    "value": 94.8473892211914,
+                    "category": "ANI outlier",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                },
+                {
+                    "name": "GCA_000023805.1",
+                    "fixed": false,
+                    "value": 94.82966613769531,
+                    "category": "ANI outlier",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                },
+                {
+                    "name": "GCA_000011725.1",
+                    "fixed": false,
+                    "value": 94.70874786376953,
+                    "category": "ANI outlier",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                },
+                {
+                    "name": "GCA_000008785.1",
+                    "fixed": false,
+                    "value": 94.58163452148438,
+                    "category": "ANI outlier",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                },
+                {
+                    "name": "GCA_000009305.1",
+                    "fixed": false,
+                    "value": 89.5479965209961,
+                    "category": "ANI outlier",
+                    "symbolSize": 10,
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {}
+                }
+            ],
+            "categories": [
+                {
+                    "name": "Pass"
+                },
+                {
+                    "name": "Gene count outlier"
+                },
+                {
+                    "name": "ANI outlier"
+                },
+                {
+                    "name": "Both outlier"
+                }
+            ],
+            "edgeLabel": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "edgeSymbol": [
+                null,
+                null
+            ],
+            "edgeSymbolSize": 10,
+            "links": [
+                {
+                    "source": "GCA_000008525.1",
+                    "target": "GCA_000021165.1",
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {},
+                    "ignoreForceLayout": false
+                },
+                {
+                    "source": "GCA_000021465.1",
+                    "target": "GCA_000021165.1",
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {},
+                    "ignoreForceLayout": false
+                },
+                {
+                    "source": "GCA_000013245.1",
+                    "target": "GCA_000021165.1",
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {},
+                    "ignoreForceLayout": false
+                },
+                {
+                    "source": "GCA_000020245.1",
+                    "target": "GCA_000021165.1",
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {},
+                    "ignoreForceLayout": false
+                },
+                {
+                    "source": "GCA_000023805.1",
+                    "target": "GCA_000021165.1",
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {},
+                    "ignoreForceLayout": false
+                },
+                {
+                    "source": "GCA_000011725.1",
+                    "target": "GCA_000021165.1",
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {},
+                    "ignoreForceLayout": false
+                },
+                {
+                    "source": "GCA_000008785.1",
+                    "target": "GCA_000021165.1",
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {},
+                    "ignoreForceLayout": false
+                },
+                {
+                    "source": "GCA_000009305.1",
+                    "target": "GCA_000021165.1",
+                    "emphasis": {},
+                    "blur": {},
+                    "select": {},
+                    "ignoreForceLayout": false
+                }
+            ]
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Pass",
+                "Gene count outlier",
+                "ANI outlier",
+                "Both outlier"
+            ],
+            "selected": {},
+            "show": false,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "ANI relationship",
+            "target": "blank",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "right": "right",
+        "bottom": "bottom",
+        "feature": {
+            "dataView": {
+                "title": "view the data",
+                "lang": [
+                    "Data view",
+                    "Close",
+                    "Refresh"
+                ]
+            },
+            "saveAsImage": {
+                "type_": "png",
+                "title": "save as png",
+                "pixel_ratio": 5,
+                "name": "pgap2.preprocessing.AniGraph"
+            }
+        }
+    }
+};
+        chart_PGAP2_preprocess_ani_scatter3d.setOption(option_PGAP2_preprocess_ani_scatter3d);
+    </script>
+<br/>                <div id="PGAP2_preprocess_species_pie" class="chart-container" style="position: absolute; width: 531px; height: 259px; top: 65px; left: 39px;"></div>
+    <script>
+        var chart_PGAP2_preprocess_species_pie = echarts.init(
+            document.getElementById('PGAP2_preprocess_species_pie'), 'white', {renderer: 'canvas'});
+        var option_PGAP2_preprocess_species_pie = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "pie",
+            "name": "Species",
+            "colorBy": "data",
+            "legendHoverLink": true,
+            "selectedMode": false,
+            "selectedOffset": 10,
+            "clockwise": true,
+            "startAngle": 90,
+            "minAngle": 0,
+            "minShowLabelAngle": 0,
+            "avoidLabelOverlap": true,
+            "stillShowZeroSum": true,
+            "percentPrecision": 2,
+            "showEmptyCircle": true,
+            "emptyCircleStyle": {
+                "color": "lightgray",
+                "borderColor": "#000",
+                "borderWidth": 0,
+                "borderType": "solid",
+                "borderDashOffset": 0,
+                "borderCap": "butt",
+                "borderJoin": "bevel",
+                "borderMiterLimit": 10,
+                "opacity": 1
+            },
+            "data": [
+                {
+                    "name": "Total",
+                    "value": 10
+                }
+            ],
+            "radius": [
+                0,
+                "30%"
+            ],
+            "center": [
+                "50%",
+                "50%"
+            ],
+            "label": {
+                "show": true,
+                "position": "inner",
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "labelLine": {
+                "show": true,
+                "showAbove": false,
+                "length": 15,
+                "length2": 15,
+                "smooth": false,
+                "minTurnAngle": 90,
+                "maxSurfaceAngle": 90
+            },
+            "tooltip": {
+                "show": true,
+                "trigger": "item",
+                "triggerOn": "mousemove|click",
+                "axisPointer": {
+                    "type": "line"
+                },
+                "showContent": true,
+                "alwaysShowContent": false,
+                "showDelay": 0,
+                "hideDelay": 100,
+                "enterable": false,
+                "confine": false,
+                "appendToBody": false,
+                "transitionDuration": 0.4,
+                "formatter": "{a} <br/>{b}: {c} ({d}%)",
+                "textStyle": {
+                    "fontSize": 14
+                },
+                "borderWidth": 0,
+                "padding": 5,
+                "order": "seriesAsc"
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        },
+        {
+            "type": "pie",
+            "name": "Filtration",
+            "colorBy": "data",
+            "legendHoverLink": true,
+            "selectedMode": false,
+            "selectedOffset": 10,
+            "clockwise": true,
+            "startAngle": 90,
+            "minAngle": 0,
+            "minShowLabelAngle": 0,
+            "avoidLabelOverlap": true,
+            "stillShowZeroSum": true,
+            "percentPrecision": 2,
+            "showEmptyCircle": true,
+            "emptyCircleStyle": {
+                "color": "lightgray",
+                "borderColor": "#000",
+                "borderWidth": 0,
+                "borderType": "solid",
+                "borderDashOffset": 0,
+                "borderCap": "butt",
+                "borderJoin": "bevel",
+                "borderMiterLimit": 10,
+                "opacity": 1
+            },
+            "data": [
+                {
+                    "name": "pass",
+                    "value": 5
+                },
+                {
+                    "name": "outlier-ani",
+                    "value": 5
+                },
+                {
+                    "name": "outlier-single",
+                    "value": 0
+                }
+            ],
+            "radius": [
+                "40%",
+                "55%"
+            ],
+            "center": [
+                "50%",
+                "50%"
+            ],
+            "label": {
+                "show": true,
+                "position": "outside",
+                "margin": 8,
+                "formatter": "{a|{a}}{abg|}\n{hr|}\n {b|{b}: }{c}  {per|{d}%}  ",
+                "backgroundColor": "#eee",
+                "borderColor": "#aaa",
+                "borderWidth": 0,
+                "borderRadius": 4,
+                "rich": {
+                    "a": {
+                        "color": "#999",
+                        "lineHeight": 22,
+                        "align": "center"
+                    },
+                    "abg": {
+                        "backgroundColor": "#e3e3e3",
+                        "width": "100%",
+                        "align": "right",
+                        "height": 22,
+                        "borderRadius": [
+                            4,
+                            4,
+                            0,
+                            0
+                        ]
+                    },
+                    "hr": {
+                        "borderColor": "#aaa",
+                        "width": "100%",
+                        "borderWidth": 0.5,
+                        "height": 0
+                    },
+                    "b": {
+                        "fontSize": 16,
+                        "lineHeight": 33
+                    },
+                    "per": {
+                        "color": "#eee",
+                        "backgroundColor": "#334455",
+                        "padding": [
+                            2,
+                            4
+                        ],
+                        "borderRadius": 2
+                    }
+                },
+                "valueAnimation": false
+            },
+            "labelLine": {
+                "show": true,
+                "showAbove": false,
+                "length": 15,
+                "length2": 15,
+                "smooth": false,
+                "minTurnAngle": 90,
+                "maxSurfaceAngle": 90
+            },
+            "tooltip": {
+                "show": true,
+                "trigger": "item",
+                "triggerOn": "mousemove|click",
+                "axisPointer": {
+                    "type": "line"
+                },
+                "showContent": true,
+                "alwaysShowContent": false,
+                "showDelay": 0,
+                "hideDelay": 100,
+                "enterable": false,
+                "confine": false,
+                "appendToBody": false,
+                "transitionDuration": 0.4,
+                "formatter": "{a} <br/>{b}: {c} ({d}%)",
+                "textStyle": {
+                    "fontSize": 14
+                },
+                "borderWidth": 0,
+                "padding": 5,
+                "order": "seriesAsc"
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Total",
+                "pass",
+                "outlier-ani",
+                "outlier-single"
+            ],
+            "selected": {},
+            "show": false,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Filtration result",
+            "target": "blank",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "right": "right",
+        "bottom": "bottom",
+        "feature": {
+            "dataView": {
+                "title": "view the data",
+                "lang": [
+                    "Data view",
+                    "Close",
+                    "Refresh"
+                ]
+            },
+            "saveAsImage": {
+                "type_": "png",
+                "title": "save as png",
+                "pixel_ratio": 5,
+                "name": "pgap2.preprocessing.SpeciesStatisticsPlot"
+            }
+        }
+    }
+};
+        chart_PGAP2_preprocess_species_pie.setOption(option_PGAP2_preprocess_species_pie);
+    </script>
+<br/>                <div id="PGAP2_preprocess_gene_completeness_bar" class="chart-container" style="position: absolute; width: 532px; height: 257px; top: 343px; left: 38px;"></div>
+    <script>
+        var chart_PGAP2_preprocess_gene_completeness_bar = echarts.init(
+            document.getElementById('PGAP2_preprocess_gene_completeness_bar'), 'light', {renderer: 'canvas'});
+        var option_PGAP2_preprocess_gene_completeness_bar = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "bar",
+            "name": "complete",
+            "legendHoverLink": true,
+            "data": [
+                {
+                    "value": 1546,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1513,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1517,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1506,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1504,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1575,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1577,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1798,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1508,
+                    "percent": 1.00
+                },
+                {
+                    "value": 1585,
+                    "percent": 1.00
+                }
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stack": "stack1",
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "50%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        },
+        {
+            "type": "bar",
+            "name": "incomplete",
+            "legendHoverLink": true,
+            "data": [
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                },
+                {
+                    "value": 0,
+                    "percent": 0.00
+                }
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stack": "stack1",
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "50%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "complete",
+                "incomplete"
+            ],
+            "selected": {},
+            "show": true,
+            "left": "40%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "axis",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "cross"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "type": "category",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisPointer": {
+                "show": true,
+                "type": "shadow",
+                "triggerTooltip": true,
+                "triggerOn": "mousemove|click"
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "GCA_000009305.1",
+                "GCA_000011725.1",
+                "GCA_000020245.1",
+                "GCA_000013245.1",
+                "GCA_000008785.1",
+                "GCA_000021165.1",
+                "GCA_000008525.1",
+                "GCA_000007905.1",
+                "GCA_000023805.1",
+                "GCA_000021465.1"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "type": "value",
+            "name": "#gene",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisTick": {
+                "show": true,
+                "alignWithLabel": false,
+                "inside": false
+            },
+            "axisLabel": {
+                "show": true,
+                "margin": 8,
+                "formatter": "{value}",
+                "valueAnimation": false
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Gene completeness",
+            "target": "blank",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "right": "right",
+        "bottom": "bottom",
+        "feature": {
+            "dataView": {
+                "title": "view the data",
+                "lang": [
+                    "Data view",
+                    "Close",
+                    "Refresh"
+                ]
+            },
+            "saveAsImage": {
+                "type_": "png",
+                "title": "save as png",
+                "pixel_ratio": 5,
+                "name": "pgap2.preprocessing.GenomeCompletenessPlot"
+            }
+        }
+    },
+    "dataZoom": [
+        {
+            "show": true,
+            "type": "inside",
+            "showDetail": true,
+            "showDataShadow": true,
+            "realtime": true,
+            "start": 20,
+            "end": 80,
+            "orient": "horizontal",
+            "xAxisIndex": [
+                0,
+                1
+            ],
+            "zoomLock": false,
+            "filterMode": "filter",
+            "disabled": false,
+            "zoomOnMouseWheel": true,
+            "moveOnMouseMove": true,
+            "moveOnMouseWheel": true,
+            "preventDefaultMouseMove": true
+        }
+    ]
+};
+        chart_PGAP2_preprocess_gene_completeness_bar.setOption(option_PGAP2_preprocess_gene_completeness_bar);
+    </script>
+<br/>                <div id="PGAP2_preprocess_gene_length_box" class="chart-container" style="position: absolute; width: 530px; height: 259px; top: 613px; left: 38px;"></div>
+    <script>
+        var chart_PGAP2_preprocess_gene_length_box = echarts.init(
+            document.getElementById('PGAP2_preprocess_gene_length_box'), 'white', {renderer: 'canvas'});
+        var option_PGAP2_preprocess_gene_length_box = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "boxplot",
+            "name": "gene length",
+            "legendHoverLink": true,
+            "hoverAnimation": true,
+            "boxWidth": [
+                7,
+                50
+            ],
+            "selectedMode": false,
+            "data": [
+                [
+                    32,
+                    148.0,
+                    253.0,
+                    389.0,
+                    3200
+                ],
+                [
+                    31,
+                    169.5,
+                    270,
+                    407.0,
+                    3186
+                ],
+                [
+                    33,
+                    168.0,
+                    270,
+                    407.5,
+                    3184
+                ],
+                [
+                    29,
+                    173.75,
+                    273.0,
+                    410.25,
+                    3185
+                ],
+                [
+                    30,
+                    179.0,
+                    275.0,
+                    413.0,
+                    3194
+                ],
+                [
+                    29,
+                    169,
+                    271,
+                    411,
+                    3192
+                ],
+                [
+                    29,
+                    165.0,
+                    268,
+                    413.0,
+                    2893
+                ],
+                [
+                    30,
+                    169.0,
+                    262.5,
+                    404.0,
+                    2894
+                ],
+                [
+                    30,
+                    167.0,
+                    266.0,
+                    400.0,
+                    3186
+                ],
+                [
+                    29,
+                    167.5,
+                    268,
+                    410.5,
+                    2906
+                ]
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "markPoint": {
+                "label": {
+                    "show": true,
+                    "position": "inside",
+                    "color": "#fff",
+                    "margin": 8,
+                    "valueAnimation": false
+                }
+            },
+            "markLine": {
+                "silent": false,
+                "precision": 2,
+                "label": {
+                    "show": true,
+                    "margin": 8,
+                    "valueAnimation": false
+                }
+            },
+            "zlevel": 0,
+            "z": 2,
+            "tooltip": {
+                "show": true,
+                "trigger": "item",
+                "triggerOn": "mousemove|click",
+                "axisPointer": {
+                    "type": "line"
+                },
+                "showContent": true,
+                "alwaysShowContent": false,
+                "showDelay": 0,
+                "hideDelay": 100,
+                "enterable": false,
+                "confine": false,
+                "appendToBody": false,
+                "transitionDuration": 0.4,
+                "formatter": function(param) { return [                            'Strain ' + param.name + ': ',                            'upper: ' + param.data[0],                            'Q1: ' + param.data[1],                            'median: ' + param.data[2],                            'Q3: ' + param.data[3],                            'lower: ' + param.data[4]                        ].join('<br/>') },
+                "textStyle": {
+                    "fontSize": 14
+                },
+                "borderWidth": 0,
+                "padding": 5,
+                "order": "seriesAsc"
+            }
+        },
+        {
+            "type": "line",
+            "name": "Average gene length",
+            "connectNulls": false,
+            "xAxisIndex": 0,
+            "symbolSize": 4,
+            "showSymbol": true,
+            "smooth": false,
+            "clip": true,
+            "step": false,
+            "stackStrategy": "samesign",
+            "data": [
+                [
+                    "GCA_000009305.1",
+                    297.6882276843467
+                ],
+                [
+                    "GCA_000011725.1",
+                    318.27891606080635
+                ],
+                [
+                    "GCA_000020245.1",
+                    321.39156229400135
+                ],
+                [
+                    "GCA_000013245.1",
+                    321.99468791500664
+                ],
+                [
+                    "GCA_000008785.1",
+                    328.5817819148936
+                ],
+                [
+                    "GCA_000021165.1",
+                    319.3447619047619
+                ],
+                [
+                    "GCA_000008525.1",
+                    318.7983512999366
+                ],
+                [
+                    "GCA_000007905.1",
+                    310.6879866518354
+                ],
+                [
+                    "GCA_000023805.1",
+                    315.5689655172414
+                ],
+                [
+                    "GCA_000021465.1",
+                    320.17665615141954
+                ]
+            ],
+            "hoverAnimation": true,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "logBase": 10,
+            "seriesLayoutBy": "column",
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 1,
+                "curveness": 0,
+                "type": "solid"
+            },
+            "areaStyle": {
+                "opacity": 0
+            },
+            "zlevel": 0,
+            "z": 0
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "gene length",
+                "Average gene length"
+            ],
+            "selected": {},
+            "show": true,
+            "left": "40%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "shadow"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 30,
+            "gridIndex": 0,
+            "axisLabel": {
+                "show": true,
+                "margin": 8,
+                "formatter": "{value}",
+                "valueAnimation": false
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "boundaryGap": true,
+            "minInterval": 0,
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true,
+                "areaStyle": {
+                    "opacity": 1
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "GCA_000009305.1",
+                "GCA_000011725.1",
+                "GCA_000020245.1",
+                "GCA_000013245.1",
+                "GCA_000008785.1",
+                "GCA_000021165.1",
+                "GCA_000008525.1",
+                "GCA_000007905.1",
+                "GCA_000023805.1",
+                "GCA_000021465.1"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "type": "value",
+            "name": "#base",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisLabel": {
+                "show": true,
+                "margin": 8,
+                "formatter": "{value}",
+                "valueAnimation": false
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Average gene length",
+            "target": "blank",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "right": "right",
+        "bottom": "bottom",
+        "feature": {
+            "dataView": {
+                "title": "view the data",
+                "lang": [
+                    "Data view",
+                    "Close",
+                    "Refresh"
+                ]
+            },
+            "saveAsImage": {
+                "type_": "png",
+                "title": "save as png",
+                "pixel_ratio": 5,
+                "name": "pgap2.preprocessing.GeneLength"
+            }
+        }
+    },
+    "dataZoom": [
+        {
+            "show": true,
+            "type": "inside",
+            "showDetail": true,
+            "showDataShadow": true,
+            "realtime": true,
+            "start": 20,
+            "end": 80,
+            "orient": "horizontal",
+            "xAxisIndex": 0,
+            "zoomLock": false,
+            "filterMode": "filter",
+            "disabled": false,
+            "zoomOnMouseWheel": true,
+            "moveOnMouseMove": true,
+            "moveOnMouseWheel": true,
+            "preventDefaultMouseMove": true
+        }
+    ]
+};
+        chart_PGAP2_preprocess_gene_length_box.setOption(option_PGAP2_preprocess_gene_length_box);
+    </script>
+<br/>                <div id="PGAP2_preprocess_genome_content_bar" class="chart-container" style="position: absolute; width: 520px; height: 256px; top: 343px; left: 587px;"></div>
+    <script>
+        var chart_PGAP2_preprocess_genome_content_bar = echarts.init(
+            document.getElementById('PGAP2_preprocess_genome_content_bar'), 'light', {renderer: 'canvas'});
+        var option_PGAP2_preprocess_genome_content_bar = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "bar",
+            "name": "A",
+            "legendHoverLink": true,
+            "data": [
+                485858,
+                482741,
+                488253,
+                488660,
+                498514,
+                505016,
+                505397,
+                579214,
+                476943,
+                512144
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stack": "stack1",
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "50%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        },
+        {
+            "type": "bar",
+            "name": "T",
+            "legendHoverLink": true,
+            "data": [
+                477214,
+                490798,
+                494333,
+                489767,
+                501121,
+                511585,
+                514075,
+                573476,
+                480968,
+                518720
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stack": "stack1",
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "50%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        },
+        {
+            "type": "bar",
+            "name": "C",
+            "legendHoverLink": true,
+            "data": [
+                296815,
+                311280,
+                315946,
+                314176,
+                323770,
+                325426,
+                327080,
+                328140,
+                307915,
+                328161
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stack": "stack1",
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "50%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        },
+        {
+            "type": "bar",
+            "name": "G",
+            "legendHoverLink": true,
+            "data": [
+                297701,
+                305135,
+                310016,
+                313133,
+                320426,
+                320986,
+                321273,
+                318316,
+                303000,
+                325013
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stack": "stack1",
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "50%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        },
+        {
+            "type": "bar",
+            "name": "N",
+            "legendHoverLink": true,
+            "data": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                42,
+                0,
+                0,
+                0
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stack": "stack1",
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "50%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "A",
+                "T",
+                "C",
+                "G",
+                "N"
+            ],
+            "selected": {},
+            "show": true,
+            "left": "40%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "axis",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "cross"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "type": "category",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisPointer": {
+                "show": true,
+                "type": "shadow",
+                "triggerTooltip": true,
+                "triggerOn": "mousemove|click"
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "GCA_000009305.1",
+                "GCA_000011725.1",
+                "GCA_000020245.1",
+                "GCA_000013245.1",
+                "GCA_000008785.1",
+                "GCA_000021165.1",
+                "GCA_000008525.1",
+                "GCA_000007905.1",
+                "GCA_000023805.1",
+                "GCA_000021465.1"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "type": "value",
+            "name": "#base",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisTick": {
+                "show": true,
+                "alignWithLabel": false,
+                "inside": false
+            },
+            "axisLabel": {
+                "show": true,
+                "margin": 8,
+                "formatter": "{value}",
+                "valueAnimation": false
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Genome content",
+            "target": "blank",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "right": "right",
+        "bottom": "bottom",
+        "feature": {
+            "dataView": {
+                "title": "view the data",
+                "lang": [
+                    "Data view",
+                    "Close",
+                    "Refresh"
+                ]
+            },
+            "saveAsImage": {
+                "type_": "png",
+                "title": "save as png",
+                "pixel_ratio": 5,
+                "name": "pgap2.preprocessing.GenomeCompositionPlot"
+            }
+        }
+    },
+    "dataZoom": [
+        {
+            "show": true,
+            "type": "inside",
+            "showDetail": true,
+            "showDataShadow": true,
+            "realtime": true,
+            "start": 20,
+            "end": 80,
+            "orient": "horizontal",
+            "zoomLock": false,
+            "filterMode": "filter",
+            "disabled": false,
+            "zoomOnMouseWheel": true,
+            "moveOnMouseMove": true,
+            "moveOnMouseWheel": true,
+            "preventDefaultMouseMove": true
+        }
+    ]
+};
+        chart_PGAP2_preprocess_genome_content_bar.setOption(option_PGAP2_preprocess_genome_content_bar);
+    </script>
+<br/>                <div id="PGAP2_preprocess_gene_code_heatmap" class="chart-container" style="position: absolute; width: 500px; height: 530px; top: 344px; left: 1133px;"></div>
+    <script>
+        var chart_PGAP2_preprocess_gene_code_heatmap = echarts.init(
+            document.getElementById('PGAP2_preprocess_gene_code_heatmap'), 'white', {renderer: 'canvas'});
+        var option_PGAP2_preprocess_gene_code_heatmap = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "heatmap",
+            "coordinateSystem": "cartesian2d",
+            "data": [
+                [
+                    3,
+                    0,
+                    340
+                ],
+                [
+                    4,
+                    0,
+                    342
+                ],
+                [
+                    6,
+                    0,
+                    349
+                ],
+                [
+                    5,
+                    0,
+                    338
+                ],
+                [
+                    2,
+                    0,
+                    346
+                ],
+                [
+                    7,
+                    0,
+                    357
+                ],
+                [
+                    1,
+                    0,
+                    362
+                ],
+                [
+                    0,
+                    0,
+                    297
+                ],
+                [
+                    9,
+                    0,
+                    333
+                ],
+                [
+                    8,
+                    0,
+                    370
+                ],
+                [
+                    3,
+                    1,
+                    201
+                ],
+                [
+                    4,
+                    1,
+                    193
+                ],
+                [
+                    6,
+                    1,
+                    196
+                ],
+                [
+                    5,
+                    1,
+                    202
+                ],
+                [
+                    2,
+                    1,
+                    202
+                ],
+                [
+                    7,
+                    1,
+                    227
+                ],
+                [
+                    1,
+                    1,
+                    211
+                ],
+                [
+                    0,
+                    1,
+                    325
+                ],
+                [
+                    9,
+                    1,
+                    200
+                ],
+                [
+                    8,
+                    1,
+                    217
+                ],
+                [
+                    3,
+                    2,
+                    92
+                ],
+                [
+                    4,
+                    2,
+                    91
+                ],
+                [
+                    6,
+                    2,
+                    83
+                ],
+                [
+                    5,
+                    2,
+                    81
+                ],
+                [
+                    2,
+                    2,
+                    89
+                ],
+                [
+                    7,
+                    2,
+                    86
+                ],
+                [
+                    1,
+                    2,
+                    86
+                ],
+                [
+                    0,
+                    2,
+                    47
+                ],
+                [
+                    9,
+                    2,
+                    91
+                ],
+                [
+                    8,
+                    2,
+                    83
+                ],
+                [
+                    3,
+                    3,
+                    721
+                ],
+                [
+                    4,
+                    3,
+                    714
+                ],
+                [
+                    6,
+                    3,
+                    736
+                ],
+                [
+                    5,
+                    3,
+                    717
+                ],
+                [
+                    2,
+                    3,
+                    717
+                ],
+                [
+                    7,
+                    3,
+                    719
+                ],
+                [
+                    1,
+                    3,
+                    743
+                ],
+                [
+                    0,
+                    3,
+                    971
+                ],
+                [
+                    9,
+                    3,
+                    717
+                ],
+                [
+                    8,
+                    3,
+                    748
+                ],
+                [
+                    3,
+                    4,
+                    49
+                ],
+                [
+                    4,
+                    4,
+                    50
+                ],
+                [
+                    6,
+                    4,
+                    36
+                ],
+                [
+                    5,
+                    4,
+                    43
+                ],
+                [
+                    2,
+                    4,
+                    36
+                ],
+                [
+                    7,
+                    4,
+                    45
+                ],
+                [
+                    1,
+                    4,
+                    40
+                ],
+                [
+                    0,
+                    4,
+                    20
+                ],
+                [
+                    9,
+                    4,
+                    40
+                ],
+                [
+                    8,
+                    4,
+                    37
+                ],
+                [
+                    3,
+                    5,
+                    44
+                ],
+                [
+                    4,
+                    5,
+                    37
+                ],
+                [
+                    6,
+                    5,
+                    40
+                ],
+                [
+                    5,
+                    5,
+                    34
+                ],
+                [
+                    2,
+                    5,
+                    32
+                ],
+                [
+                    7,
+                    5,
+                    39
+                ],
+                [
+                    1,
+                    5,
+                    40
+                ],
+                [
+                    0,
+                    5,
+                    21
+                ],
+                [
+                    9,
+                    5,
+                    36
+                ],
+                [
+                    8,
+                    5,
+                    32
+                ],
+                [
+                    3,
+                    6,
+                    19
+                ],
+                [
+                    4,
+                    6,
+                    21
+                ],
+                [
+                    6,
+                    6,
+                    15
+                ],
+                [
+                    5,
+                    6,
+                    17
+                ],
+                [
+                    2,
+                    6,
+                    18
+                ],
+                [
+                    7,
+                    6,
+                    18
+                ],
+                [
+                    1,
+                    6,
+                    16
+                ],
+                [
+                    0,
+                    6,
+                    26
+                ],
+                [
+                    9,
+                    6,
+                    22
+                ],
+                [
+                    8,
+                    6,
+                    20
+                ],
+                [
+                    3,
+                    7,
+                    30
+                ],
+                [
+                    4,
+                    7,
+                    20
+                ],
+                [
+                    6,
+                    7,
+                    25
+                ],
+                [
+                    5,
+                    7,
+                    26
+                ],
+                [
+                    2,
+                    7,
+                    25
+                ],
+                [
+                    7,
+                    7,
+                    32
+                ],
+                [
+                    1,
+                    7,
+                    32
+                ],
+                [
+                    0,
+                    7,
+                    20
+                ],
+                [
+                    9,
+                    7,
+                    22
+                ],
+                [
+                    8,
+                    7,
+                    22
+                ],
+                [
+                    3,
+                    8,
+                    50
+                ],
+                [
+                    4,
+                    8,
+                    45
+                ],
+                [
+                    6,
+                    8,
+                    37
+                ],
+                [
+                    5,
+                    8,
+                    48
+                ],
+                [
+                    2,
+                    8,
+                    39
+                ],
+                [
+                    7,
+                    8,
+                    52
+                ],
+                [
+                    1,
+                    8,
+                    47
+                ],
+                [
+                    0,
+                    8,
+                    71
+                ],
+                [
+                    9,
+                    8,
+                    47
+                ],
+                [
+                    8,
+                    8,
+                    56
+                ]
+            ],
+            "label": {
+                "show": false,
+                "position": "inside",
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "selectedMode": false,
+            "zlevel": 0,
+            "z": 2
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                ""
+            ],
+            "selected": {},
+            "show": true,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "left": "15%"
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "GCA_000007905.1",
+                "GCA_000008525.1",
+                "GCA_000008785.1",
+                "GCA_000009305.1",
+                "GCA_000011725.1",
+                "GCA_000013245.1",
+                "GCA_000020245.1",
+                "GCA_000021165.1",
+                "GCA_000021465.1",
+                "GCA_000023805.1"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "ATG|TGA",
+                "ATG|TAG",
+                "TTG|TAA",
+                "ATG|TAA",
+                "TTG|TGA",
+                "TTG|TAG",
+                "GTG|TAG",
+                "GTG|TGA",
+                "GTG|TAA"
+            ]
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Gene coden distribution",
+            "target": "blank",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "right": "right",
+        "bottom": "bottom",
+        "feature": {
+            "dataView": {
+                "title": "view the data",
+                "lang": [
+                    "Data view",
+                    "Close",
+                    "Refresh"
+                ]
+            },
+            "saveAsImage": {
+                "type_": "png",
+                "title": "save as png",
+                "pixel_ratio": 5,
+                "name": "pgap2.preprocessing.StrainCodenUsagePlot"
+            }
+        }
+    },
+    "visualMap": {
+        "show": true,
+        "type": "continuous",
+        "min": 0,
+        "max": 971,
+        "inRange": {
+            "color": [
+                "#50a3ba",
+                "#eac763",
+                "#d94e5d"
+            ]
+        },
+        "calculable": true,
+        "inverse": false,
+        "splitNumber": 5,
+        "hoverLink": true,
+        "orient": "horizontal",
+        "top": "1%",
+        "right": "5%",
+        "padding": 5,
+        "showLabel": true,
+        "itemWidth": 20,
+        "itemHeight": 140,
+        "borderWidth": 0
+    },
+    "dataZoom": [
+        {
+            "show": true,
+            "type": "inside",
+            "showDetail": true,
+            "showDataShadow": true,
+            "realtime": true,
+            "start": 20,
+            "end": 80,
+            "orient": "horizontal",
+            "zoomLock": false,
+            "filterMode": "filter",
+            "disabled": false,
+            "zoomOnMouseWheel": true,
+            "moveOnMouseMove": true,
+            "moveOnMouseWheel": true,
+            "preventDefaultMouseMove": true
+        }
+    ]
+};
+        chart_PGAP2_preprocess_gene_code_heatmap.setOption(option_PGAP2_preprocess_gene_code_heatmap);
+    </script>
+<br/>                <div id="PGAP2_preprocess_half_core_line" class="chart-container" style="position: absolute; width: 523px; height: 258px; top: 613px; left: 585px;"></div>
+    <script>
+        var chart_PGAP2_preprocess_half_core_line = echarts.init(
+            document.getElementById('PGAP2_preprocess_half_core_line'), 'white', {renderer: 'canvas'});
+        var option_PGAP2_preprocess_half_core_line = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "line",
+            "name": "Half core",
+            "connectNulls": false,
+            "xAxisIndex": 0,
+            "symbolSize": 4,
+            "showSymbol": true,
+            "smooth": false,
+            "clip": true,
+            "step": false,
+            "stackStrategy": "samesign",
+            "data": [
+                [
+                    "GCA_000007905.1",
+                    758
+                ],
+                [
+                    "GCA_000008525.1",
+                    1092
+                ],
+                [
+                    "GCA_000008785.1",
+                    1092
+                ],
+                [
+                    "GCA_000009305.1",
+                    1022
+                ],
+                [
+                    "GCA_000011725.1",
+                    1091
+                ],
+                [
+                    "GCA_000013245.1",
+                    1090
+                ],
+                [
+                    "GCA_000020245.1",
+                    1084
+                ],
+                [
+                    "GCA_000021165.1",
+                    1094
+                ],
+                [
+                    "GCA_000021465.1",
+                    1084
+                ],
+                [
+                    "GCA_000023805.1",
+                    1085
+                ]
+            ],
+            "hoverAnimation": true,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "logBase": 10,
+            "seriesLayoutBy": "column",
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 1,
+                "curveness": 0,
+                "type": "solid"
+            },
+            "areaStyle": {
+                "opacity": 0
+            },
+            "markPoint": {
+                "label": {
+                    "show": true,
+                    "position": "inside",
+                    "color": "#fff",
+                    "margin": 8,
+                    "valueAnimation": false
+                },
+                "data": [
+                    {
+                        "name": "Maximal value",
+                        "type": "max"
+                    },
+                    {
+                        "name": "Minimal value",
+                        "type": "min"
+                    }
+                ]
+            },
+            "markLine": {
+                "silent": false,
+                "precision": 2,
+                "label": {
+                    "show": true,
+                    "margin": 8,
+                    "valueAnimation": false
+                },
+                "data": [
+                    {
+                        "name": "Average value",
+                        "type": "average"
+                    }
+                ]
+            },
+            "zlevel": 0,
+            "z": 0,
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        },
+        {
+            "type": "line",
+            "name": "Single cloud",
+            "connectNulls": false,
+            "xAxisIndex": 0,
+            "symbolSize": 4,
+            "showSymbol": true,
+            "smooth": false,
+            "clip": true,
+            "step": false,
+            "stackStrategy": "samesign",
+            "data": [
+                [
+                    "GCA_000007905.1",
+                    798
+                ],
+                [
+                    "GCA_000008525.1",
+                    77
+                ],
+                [
+                    "GCA_000008785.1",
+                    47
+                ],
+                [
+                    "GCA_000009305.1",
+                    203
+                ],
+                [
+                    "GCA_000011725.1",
+                    62
+                ],
+                [
+                    "GCA_000013245.1",
+                    52
+                ],
+                [
+                    "GCA_000020245.1",
+                    60
+                ],
+                [
+                    "GCA_000021165.1",
+                    69
+                ],
+                [
+                    "GCA_000021465.1",
+                    78
+                ],
+                [
+                    "GCA_000023805.1",
+                    74
+                ]
+            ],
+            "hoverAnimation": true,
+            "label": {
+                "show": false,
+                "margin": 8,
+                "valueAnimation": false
+            },
+            "logBase": 10,
+            "seriesLayoutBy": "column",
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 1,
+                "curveness": 0,
+                "type": "solid"
+            },
+            "areaStyle": {
+                "opacity": 0
+            },
+            "markPoint": {
+                "label": {
+                    "show": true,
+                    "position": "inside",
+                    "color": "#fff",
+                    "margin": 8,
+                    "valueAnimation": false
+                },
+                "data": [
+                    {
+                        "name": "Maximal value",
+                        "type": "max"
+                    },
+                    {
+                        "name": "Minimal value",
+                        "type": "min"
+                    }
+                ]
+            },
+            "markLine": {
+                "silent": false,
+                "precision": 2,
+                "label": {
+                    "show": true,
+                    "margin": 8,
+                    "valueAnimation": false
+                },
+                "data": [
+                    {
+                        "name": "Average value",
+                        "type": "average"
+                    }
+                ]
+            },
+            "zlevel": 0,
+            "z": 0,
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Half core",
+                "Single cloud"
+            ],
+            "selected": {},
+            "show": true,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "axis",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "type": "category",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "boundaryGap": false,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "GCA_000007905.1",
+                "GCA_000008525.1",
+                "GCA_000008785.1",
+                "GCA_000009305.1",
+                "GCA_000011725.1",
+                "GCA_000013245.1",
+                "GCA_000020245.1",
+                "GCA_000021165.1",
+                "GCA_000021465.1",
+                "GCA_000023805.1"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Gene cluster",
+            "target": "blank",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "right": "right",
+        "bottom": "bottom",
+        "feature": {
+            "dataView": {
+                "title": "view the data",
+                "lang": [
+                    "Data view",
+                    "Close",
+                    "Refresh"
+                ]
+            },
+            "saveAsImage": {
+                "type_": "png",
+                "title": "save as png",
+                "pixel_ratio": 5,
+                "name": "pgap2.preprocessing.HalfOrSingleGeneClusterPlot"
+            }
+        }
+    }
+};
+        chart_PGAP2_preprocess_half_core_line.setOption(option_PGAP2_preprocess_half_core_line);
+    </script>
+<br/>    </div>
+    <script>
+            $('#PGAP2_preprocess_ani_scatter3d').css('border-style', 'dashed').css('border-width', '0px');$("#PGAP2_preprocess_ani_scatter3d>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#PGAP2_preprocess_ani_scatter3d'), function() { chart_PGAP2_preprocess_ani_scatter3d.resize()});
+            $('#PGAP2_preprocess_species_pie').css('border-style', 'dashed').css('border-width', '0px');$("#PGAP2_preprocess_species_pie>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#PGAP2_preprocess_species_pie'), function() { chart_PGAP2_preprocess_species_pie.resize()});
+            $('#PGAP2_preprocess_gene_completeness_bar').css('border-style', 'dashed').css('border-width', '0px');$("#PGAP2_preprocess_gene_completeness_bar>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#PGAP2_preprocess_gene_completeness_bar'), function() { chart_PGAP2_preprocess_gene_completeness_bar.resize()});
+            $('#PGAP2_preprocess_gene_length_box').css('border-style', 'dashed').css('border-width', '0px');$("#PGAP2_preprocess_gene_length_box>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#PGAP2_preprocess_gene_length_box'), function() { chart_PGAP2_preprocess_gene_length_box.resize()});
+            $('#PGAP2_preprocess_genome_content_bar').css('border-style', 'dashed').css('border-width', '0px');$("#PGAP2_preprocess_genome_content_bar>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#PGAP2_preprocess_genome_content_bar'), function() { chart_PGAP2_preprocess_genome_content_bar.resize()});
+            $('#PGAP2_preprocess_gene_code_heatmap').css('border-style', 'dashed').css('border-width', '0px');$("#PGAP2_preprocess_gene_code_heatmap>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#PGAP2_preprocess_gene_code_heatmap'), function() { chart_PGAP2_preprocess_gene_code_heatmap.resize()});
+            $('#PGAP2_preprocess_half_core_line').css('border-style', 'dashed').css('border-width', '0px');$("#PGAP2_preprocess_half_core_line>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#PGAP2_preprocess_half_core_line'), function() { chart_PGAP2_preprocess_half_core_line.resize()});
+            var charts_id = ['PGAP2_preprocess_ani_scatter3d','PGAP2_preprocess_species_pie','PGAP2_preprocess_gene_completeness_bar','PGAP2_preprocess_gene_length_box','PGAP2_preprocess_genome_content_bar','PGAP2_preprocess_gene_code_heatmap','PGAP2_preprocess_half_core_line'];
+function downloadCfg () {
+    const fileName = 'chart_config.json'
+    let downLink = document.createElement('a')
+    downLink.download = fileName
+
+    let result = []
+    for(let i=0; i<charts_id.length; i++) {
+        chart = $('#'+charts_id[i])
+        result.push({
+            cid: charts_id[i],
+            width: chart.css("width"),
+            height: chart.css("height"),
+            top: chart.offset().top + "px",
+            left: chart.offset().left + "px"
+        })
+    }
+
+    let blob = new Blob([JSON.stringify(result)])
+    downLink.href = URL.createObjectURL(blob)
+    document.body.appendChild(downLink)
+    downLink.click()
+    document.body.removeChild(downLink)
+}
+    </script>
+</body>
+</html>
